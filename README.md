@@ -1,16 +1,18 @@
-## Hi there 👋
+## Stevan Ramon
 
-<!--
-**StevanHRG/StevanHRG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist working where machine learning meets physical infrastructure —
+water networks, wind energy and industrial inspection.
 
-Here are some ideas to get you started:
+- 🔊 **Acoustic deep learning** — CNNs on mel-spectrograms for leak detection
+  in municipal water networks
+- 👁️ **Computer vision** — instance segmentation, object detection and tracking
+  for industrial inspection
+- 📄 **ICPR 2026, first author** — [YOLOv8-CBAM](https://github.com/StevanHRG/YOLOv8-CBAM),
+  Springer LNCS vol. 16812
+- 🎓 MSc in Computer Science (AI), Federal University of São Carlos (UFSCar)
+- 🇪🇺 EU citizen (Spain) — open to relocate within the EU/EEA and Switzerland
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · PyTorch · TensorFlow · scikit-learn · OpenCV · YOLOv8 ·
+SQL · AWS · Docker · Ollama
+
+[LinkedIn](https://www.linkedin.com/in/stevan-ramon/) · stevanrrgoes@gmail.com
